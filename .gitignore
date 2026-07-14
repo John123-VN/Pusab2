@@ -1,0 +1,75 @@
+# Gradle
+.gradle/
+build/
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+local.properties
+.classpath
+.project
+.cproject
+.c9/
+*.launch
+.settings/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Android
+.Android
+bin/
+gen/
+out/
+.settings/
+lint.xml
+
+# Build results
+target/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# IDE
+*.sublime-project
+*.sublime-workspace
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# CMake
+CMakeLists.txt.user
+
+# Dependencies
+.gradle/wrapper/
